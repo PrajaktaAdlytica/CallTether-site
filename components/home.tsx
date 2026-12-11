@@ -1,4 +1,5 @@
 "use client";
+import { StartupTeam } from "@/components/StartupTeam";
 import { useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
@@ -1017,6 +1018,7 @@ export function Home() {
           <FAQ />
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );

@@ -220,6 +220,7 @@ const groups = [
     name: "Company",
     links: [
       ["Our approach", "/about"],
+      ["Team", "/team"],
       ["Contact", "/contact"],
       ["Sign in", "/sign-in"],
     ],

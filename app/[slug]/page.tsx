@@ -1,3 +1,4 @@
+import { StartupTeam } from "@/components/StartupTeam";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -564,6 +565,7 @@ function About() {
             </address>
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );
