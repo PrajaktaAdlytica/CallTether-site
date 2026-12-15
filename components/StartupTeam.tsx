@@ -71,7 +71,6 @@ export function StartupTeam({ full = false }: { full?: boolean }) {
             );
           })}
         </ul>
-        <p className="startup-team-note">Illustrative team profiles with generated portraits.</p>
       </div>
     </section>
   );
